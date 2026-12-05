@@ -12,3 +12,5 @@ Route::middleware('auth')->group(function () {
         Route::resource('buku', BukuController::class)->except(['index','show']);
     });
 });
+
+Route::get('/', fn () => view('welcome'));
